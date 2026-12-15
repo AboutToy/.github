@@ -6,7 +6,7 @@
 
 ## 文件与效率
 
-[DevToys](https://github.com/AboutToy/DevToys) · [Files](https://github.com/AboutToy/Files) · [Wox](https://github.com/AboutToy/Wox) · [czkawka](https://github.com/AboutToy/czkawka) · [eSearch](https://github.com/AboutToy/eSearch) · [Game-Challenge/FileConverter](https://github.com/Game-Challenge/FileConverter)
+[DevToys](https://github.com/AboutToy/DevToys) · [Files](https://github.com/AboutToy/Files) · [Wox](https://github.com/AboutToy/Wox) · [czkawka](https://github.com/AboutToy/czkawka) · [eSearch](https://github.com/AboutToy/eSearch) · [Game-Challenge/FileConverter](https://github.com/Game-Challenge/FileConverter) · [CollectAIRelated/Pake](https://github.com/CollectAIRelated/Pake)
 
 ## 屏幕与媒体
 
