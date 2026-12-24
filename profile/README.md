@@ -18,7 +18,7 @@
 
 ## 创客与设计
 
-[Digital-Logic-Sim](https://github.com/AboutToy/Digital-Logic-Sim) · [ElectronBot](https://github.com/AboutToy/ElectronBot) · [FreeCAD](https://github.com/AboutToy/FreeCAD)
+[Digital-Logic-Sim](https://github.com/AboutToy/Digital-Logic-Sim)（数字电路模拟器） · [ElectronBot](https://github.com/AboutToy/ElectronBot) · [FreeCAD](https://github.com/AboutToy/FreeCAD)
 
 ## 相关方向
 
